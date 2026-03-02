@@ -1,0 +1,23 @@
+# ──────────────────────────────────────────────
+# PaddleOCR + spaCy — Dependencies
+# Mac M2 ARM64, CPU-only
+# ──────────────────────────────────────────────
+
+# PaddlePaddle — CPU build for Apple Silicon
+# Install from the official stable CPU index:
+#   pip install paddlepaddle==3.2.1 -i https://www.paddlepaddle.org.cn/packages/stable/cpu/
+paddlepaddle==3.2.1
+
+# PaddleOCR with document parsing (PP-StructureV3)
+paddleocr[doc-parser]
+
+# spaCy — NLP post-processing
+spacy>=3.7.0
+
+# ──── Post-install: download spaCy model ────
+# python -m spacy download en_core_web_sm
+
+# ──── Optional: FastAPI integration ────
+# fastapi>=0.110.0
+# uvicorn[standard]>=0.29.0
+# python-multipart>=0.0.9
